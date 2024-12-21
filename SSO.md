@@ -1,4 +1,4 @@
-# SSO integration
+## SSO integration
 
 SSO is a relatively simple and straightforward solution for single sign on (SSO).
 
