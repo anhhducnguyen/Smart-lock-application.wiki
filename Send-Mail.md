@@ -44,7 +44,7 @@
 - **HTML Email:** Email có nội dung định dạng bằng HTML, cho phép hiển thị giao diện đẹp hơn so với văn bản thuần.
 
 
-## Send Email
+## Install
 
 **Step 1 .** Create `authentication`
 
