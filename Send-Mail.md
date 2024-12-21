@@ -1,4 +1,49 @@
 
+## 1. **Thành phần chính trong hệ thống gửi email**
+
+- Backend gửi email (Email Backend): Django hỗ trợ nhiều loại backend để xử lý gửi email, bao gồm:
+  - **django.core.mail.backends.smtp.EmailBackend:** Sử dụng SMTP server để gửi email (phổ biến nhất).
+  - **django.core.mail.backends.console.EmailBackend:** In email ra console thay vì gửi (dùng trong môi trường phát triển).
+  - **django.core.mail.backends.filebased.EmailBackend:** Lưu email vào file thay vì gửi.
+  - **django.core.mail.backends.locmem.EmailBackend:** Lưu email vào bộ nhớ cục bộ (RAM) thay vì gửi.
+
+- **SMTP server:** Là máy chủ xử lý và chuyển tiếp email (ví dụ: Gmail SMTP server, Outlook SMTP server, v.v.).
+- Thư viện Django Mail: Django cung cấp lớp và hàm để quản lý việc gửi email, như:
+  - **send_mail:** Gửi email đơn giản.
+  - **EmailMessage:** Tùy chỉnh email chi tiết hơn.
+  - **send_mass_mail:** Gửi nhiều email cùng lúc.
+
+## 2. **Quá trình gửi email**
+
+1. **Cấu hình SMTP:**
+
+- Django cần kết nối đến một server SMTP bằng cách cung cấp thông tin như host, port, username, password, và các thiết lập bảo mật (TLS/SSL).
+- Các thông tin này được khai báo trong tệp settings.py.
+
+2. **Tạo email:**
+
+- Email được tạo bằng cách chỉ định các thành phần như tiêu đề, nội dung, người gửi, và danh sách người nhận.
+- Có thể thêm các tệp đính kèm, định dạng HTML, hoặc CC/BCC nếu cần.
+
+3. **Gửi email:**
+
+- Django gửi email bằng cách sử dụng backend được cấu hình. Nếu dùng `SMTPBackend`, Django sẽ thực hiện kết nối với server SMTP, gửi dữ liệu email, và nhận phản hồi từ server.
+
+4. **Xử lý lỗi:**
+
+- Nếu có lỗi (ví dụ, thông tin đăng nhập không đúng, kết nối đến server thất bại), Django sẽ ném ra exception, trừ khi `fail_silently=True`.
+
+## 3. **Các lợi ích của hệ thống gửi email trong Django**
+**Tích hợp dễ dàng:** Django hỗ trợ nhiều backend, giúp linh hoạt trong việc triển khai email ở các môi trường khác nhau.
+**Bảo mật tốt:** Hỗ trợ giao thức bảo mật TLS/SSL.
+**Tùy chỉnh mạnh mẽ:** Có thể tùy chỉnh chi tiết email (HTML, tệp đính kèm, v.v.).
+
+## 4. **Một số khái niệm quan trọng**
+- **SMTP Server:** Là nơi xử lý và chuyển tiếp email từ ứng dụng đến người nhận.
+- **TLS/SSL:** Giao thức mã hóa giúp bảo mật quá trình gửi email.
+- **HTML Email:** Email có nội dung định dạng bằng HTML, cho phép hiển thị giao diện đẹp hơn so với văn bản thuần.
+
+
 ## Send Email
 
 **Step 1 .** Create `authentication`
