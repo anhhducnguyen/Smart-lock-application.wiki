@@ -18,8 +18,8 @@
 
 - Entity model diagram [Entity model](https://app.diagrams.net/#G1aycB_ICZ5spTGWvPHeyXakh26lZwChiH#%7B%22pageId%22%3A%22UW8uLToWk2TmGCTRfEwL%22%7D)
 - UseCase diagram [UseCase](https://app.diagrams.net/#G1aycB_ICZ5spTGWvPHeyXakh26lZwChiH#%7B%22pageId%22%3A%22jEhu4R0sl7Ym2NLxA3Mh%22%7D)
-- Activity diagram [Activity](https://app.diagrams.net/#G1aycB_ICZ5spTGWvPHeyXakh26lZwChiH#%7B%22pageId%22%3A%22CT_zwrTHj1BpMJcWZkTW%22%7D)
-- Sequence diagram [Sequence](https://app.diagrams.net/#G1aycB_ICZ5spTGWvPHeyXakh26lZwChiH#%7B%22pageId%22%3A%22n1117ULwvE_Z6nBBALjo%22%7D)
+- Activity diagram [Activity](https://drive.google.com/file/d/1e6J2a2tN7P5yhhyxcOzE1jbKqnIMfI6L/view?usp=sharing)
+- Sequence diagram [Sequence](https://drive.google.com/file/d/1e6J2a2tN7P5yhhyxcOzE1jbKqnIMfI6L/view?usp=sharing)
 
 
 ### Database
