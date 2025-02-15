@@ -83,6 +83,29 @@ Khi kết nối thành công, cửa sổ **Terminal** sẽ hiện ra yêu cầu 
 
 ---
 
+## 3. Kết nối SSH sử dụng VScode
+
+#### 🛠️ Bước 1: Tải `Remote - SSH` từ extensions của VScode
+
+![image](https://github.com/user-attachments/assets/bd4da6a4-0472-485a-8131-e79ead6f0f89)
+
+
+#### 🛠️ Bước 2: Nhấn `F1` nhập **Remote - SSH: Add New SSH Host**
+
+```bash
+ssh admin@192.168.1.2
+```
+
+🔔 **Lưu ý:** ssh <user>@<hostname -I>.  
+
+Chọn `Enter` để tạo file `config` với nội dung
+
+```
+Host 192.168.1.2
+  HostName 192.168.1.2
+  User admin
+```
+
 
 
 
