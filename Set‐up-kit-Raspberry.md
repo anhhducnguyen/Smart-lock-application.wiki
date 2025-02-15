@@ -83,26 +83,78 @@ Khi kết nối thành công, cửa sổ **Terminal** sẽ hiện ra yêu cầu 
 
 ---
 
-## 3. Kết nối SSH sử dụng VScode
+## 🖥️ 3. Kết nối SSH sử dụng **VSCode**
 
-#### 🛠️ Bước 1: Tải `Remote - SSH` từ extensions của VScode
+---
 
-![image](https://github.com/user-attachments/assets/bd4da6a4-0472-485a-8131-e79ead6f0f89)
+#### 🔍 **Bước 1: Cài đặt tiện ích `Remote - SSH`**
+
+1. Mở **VSCode**.  
+2. Chọn **Extensions** *(hoặc nhấn `Ctrl + Shift + X`)*.  
+3. Tìm và cài đặt **`Remote - SSH`** *(của Microsoft)*.  
+
+![Remote SSH Extension](https://github.com/user-attachments/assets/bd4da6a4-0472-485a-8131-e79ead6f0f89)  
+
+---
+
+#### 🔍 **Bước 2: Thêm máy chủ SSH mới**
+
+1. Nhấn **`F1`** *(hoặc `Ctrl + Shift + P`)* để mở **Command Palette**.  
+2. Nhập:  
+   ```bash
+   Remote - SSH: Add New SSH Hot
+   ```
+3. Gõ lệnh kết nối:
+
+   ```bash
+   ssh admin@192.168.1.2
+   ```
+4. Nhấn **Enter** để tạo file `~/.ssh/config` với nội dung:
+
+   ```bash
+   Host 192.168.1.2
+        HostName 192.168.1.2
+        User admin
+   ```
 
 
-#### 🛠️ Bước 2: Nhấn `F1` nhập **Remote - SSH: Add New SSH Host**
+💡 Giải thích:
 
-```bash
-ssh admin@192.168.1.2
-```
+* Host: Tên hiển thị trong VSCode.
+* HostName: Địa chỉ IP của Raspberry Pi.
+* User: Tên người dùng trên Pi (mặc định là pi nếu không đổi).
 
-Chọn `Enter` để tạo file `config` với nội dung
+#### 🔍 **Bước 3: Kết nối tới máy chủ SSH**
 
-```
-Host 192.168.1.2
-  HostName 192.168.1.2
-  User admin
-```
+1. Nhấn **F1** mở **Command Palette**.
+
+2. Nhập:
+ 
+   ```bash
+   Remote - SSH: Connect to Host
+   ```
+
+3. Chọn 192.168.1.2 _(hoặc tên bạn đã đặt trong file config)_.
+
+4. Khi được yêu cầu, nhập mật khẩu SSH.
+
+5. Nhấn Enter để hoàn tất kết nối.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
