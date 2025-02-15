@@ -96,8 +96,6 @@ Khi kết nối thành công, cửa sổ **Terminal** sẽ hiện ra yêu cầu 
 ssh admin@192.168.1.2
 ```
 
-🔔 **Lưu ý:** ssh <user>@<hostname -I>.  
-
 Chọn `Enter` để tạo file `config` với nội dung
 
 ```
