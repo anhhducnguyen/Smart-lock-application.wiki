@@ -142,22 +142,6 @@ Khi kết nối thành công, cửa sổ **Terminal** sẽ hiện ra yêu cầu 
 
 
 
-```bash
-
-Command ::              
-			sudo apt-get update
-			sudo apt-get upgrade
-CV2 ::  		pip3 install opencv-python --break-system-packages
-Cmake :: 		sudo apt install cmake
-			cmake --version
-			pip3 install dlib --break-system-packages (it take 1 hours to install)					 
-face_recognition :: 	pip3 install face_recognition --break-system-packages
- xlwt  :: 		pip3 install xlwt --break-system-packages
-xlrd :; 		pip3 install xlrd --break-system-packages
-xlutils :		pip3 install xlutils --break-system-packages
-
-```
-
 
 
 
