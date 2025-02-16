@@ -32,3 +32,6 @@
 💡 **Lưu ý:**  
 - `--break-system-packages` cho phép cài đặt thư viện vào môi trường hệ thống khi dùng Python 3.12.  
 - Quá trình cài đặt `dlib` có thể mất thời gian, hãy kiên nhẫn. ⏳  
+
+- `pip3 install torch torchvision --extra-index-url https://download.pytorch.org/whl/cpu --break-system-packages`
+- `sudo pip3 install firebase-admin --break-system-packages`
